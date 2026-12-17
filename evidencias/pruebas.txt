@@ -1,0 +1,19 @@
+Pruebas de modelo, controlador y persistencia - Java 21
+Pruebas correctas: reservas, envíos, cancelaciones, emergencia, descuento autorizado y disponibilidad por fecha.
+OK: archivo de texto UTF-8
+OK: recuperación de datos base y nuevo cliente
+OK: recuperación de pasaje y encomienda
+OK: ocupación por vuelo restaurada
+OK: carga restaurada (1313 kg)
+OK: ventas por fecha ($43.000)
+OK: medios de pago recuperados
+OK: modificación de reserva y fecha original
+OK: modificación inválida conserva envío
+OK: cambios persistentes y total recalculado ($48.000)
+OK: bajas persistentes y capacidad recuperada
+OK: archivo inválido no reemplaza listas
+OK: archivo vacío válido no repuebla datos
+Todas las pruebas de persistencia correctas.
+
+Revisión de sintaxis: 14 archivos Java correctos (incluye las clases de JavaFX).
+Compilación y ejecución de JavaFX con Maven: pendiente en el equipo del grupo; este entorno no dispone de Maven ni de las bibliotecas JavaFX.
